@@ -1,0 +1,31 @@
+# Unity/AR Project Ignore Rules
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Vuforia data
+.vuforia/
+
+# Cache & settings
+UserSettings/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large media files
+*.mp4
+*.mov
+*.zip
+*.rar
+*.exe
+*.unitypackage
